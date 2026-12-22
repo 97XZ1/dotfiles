@@ -22,7 +22,8 @@ vim.g.maplocalleader = "\\"
 
 require("lazy").setup({
     spec = {
-        { import = "plugins" }
+        { import = "plugins" },
+        { import = "themes/gruvbox/dark" }
     },
     checker = { enabled = true }
 })
