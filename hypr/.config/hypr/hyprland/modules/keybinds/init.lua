@@ -1,0 +1,5 @@
+require("hyprland.modules.keybinds.workspace")
+require("hyprland.modules.keybinds.window.focus")
+require("hyprland.modules.keybinds.window.move")
+require("hyprland.modules.keybinds.window.controls")
+require("hyprland.modules.keybinds.run")
